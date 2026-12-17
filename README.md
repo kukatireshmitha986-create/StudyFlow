@@ -1,32 +1,32 @@
 # 🚀 StudyFlow
 
-<h3 align="center">Your Personal Smart Study Planner</h3>
+\<h3 align="center">Your Personal Smart Study Planner\</h3>
 
-<p align="center">
-  <b>Plan Better. Learn Smarter. Track Your Progress.</b>
-</p>
+\<p align="center">
+&#x20; \<b>Plan Better. Learn Smarter. Track Your Progress.\</b>
+\</p>
 
-<p align="center">
-  A full-stack MERN application that helps students organize study sessions, manage schedules, and monitor their daily learning progress.
-</p>
+\<p align="center">
+&#x20; A full-stack MERN application that helps students organize study sessions, manage schedules, and monitor their daily learning progress.
+\</p>
 
-<p align="center">
-  <a href="https://study-flow-red-eta.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_StudyFlow-635BFF?style=for-the-badge" alt="Live Demo"/>
-  </a>
-  <a href="https://github.com/kukatireshmitha986-create/StudyFlow">
-    <img src="https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://study-flow-red-eta.vercel.app/](https://study-flow-red-eta.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🌐\_LIVE_DEMO-Visit_StudyFlow-635BFF?style=for-the-badge](https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_StudyFlow-635BFF?style=for-the-badge)" alt="Live Demo"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/kukatireshmitha986-create/StudyFlow](https://github.com/kukatireshmitha986-create/StudyFlow)">
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-Framework-000000?style=flat-square&logo=express"/>
-  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel"/>
-  <img src="https://img.shields.io/badge/Render-Backend-46E3B7?style=flat-square&logo=render&logoColor=black"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square\&logo=react\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Express.js-Framework-000000?style=flat-square&logo=express](https://img.shields.io/badge/Express.js-Framework-000000?style=flat-square\&logo=express)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Database-47A248?style=flat-square\&logo=mongodb\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel](https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square\&logo=vercel)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Render-Backend-46E3B7?style=flat-square&logo=render&logoColor=black](https://img.shields.io/badge/Render-Backend-46E3B7?style=flat-square\&logo=render\&logoColor=black)"/>
+\</p>
 
 ---
 
@@ -42,31 +42,31 @@ The application combines secure authentication, RESTful APIs, MongoDB database i
 
 ## 🌟 What makes StudyFlow useful?
 
-| 📚 Study Management | 📊 Progress Tracking |
-|:---|:---|
-| Create, edit, view, and delete study sessions. | Monitor completed sessions and study duration. |
-| Organize subjects and learning topics. | View daily learning progress. |
-| Set study dates and reminder times. | Identify Pending, Due Now, and Overdue sessions. |
+| 📚 Study Management                            | 📊 Progress Tracking                             |
+| :--------------------------------------------- | :----------------------------------------------- |
+| Create, edit, view, and delete study sessions. | Monitor completed sessions and study duration.   |
+| Organize subjects and learning topics.         | View daily learning progress.                    |
+| Set study dates and reminder times.            | Identify Pending, Due Now, and Overdue sessions. |
 
-| 🔐 Secure Access | 📱 Responsive Experience |
-|:---|:---|
-| JWT-based authentication. | Responsive application interface. |
-| Hashed password storage. | Organized dashboard and forms. |
+| 🔐 Secure Access              | 📱 Responsive Experience               |
+| :---------------------------- | :------------------------------------- |
+| JWT-based authentication.     | Responsive application interface.      |
+| Hashed password storage.      | Organized dashboard and forms.         |
 | Protected user-specific data. | Simple navigation and user experience. |
 
 ## 🖥️ Live Demo
 
-<p align="center">
-  <a href="https://study-flow-red-eta.vercel.app/">
-    <img src="https://img.shields.io/badge/OPEN_LIVE_APPLICATION-635BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Live Application"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://study-flow-red-eta.vercel.app/](https://study-flow-red-eta.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/OPEN_LIVE_APPLICATION-635BFF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/OPEN_LIVE_APPLICATION-635BFF?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Open Live Application"/>
+&#x20; \</a>
+\</p>
 
-| Component | Deployment |
-|:---|:---|
-| Frontend | [StudyFlow on Vercel](https://study-flow-red-eta.vercel.app/) |
-| Backend | [StudyFlow API on Render](https://studyflow-backend-qnxc.onrender.com/) |
-| Database | MongoDB Atlas |
+| Component   | Deployment                                                                  |
+| :---------- | :-------------------------------------------------------------------------- |
+| Frontend    | [StudyFlow on Vercel](https://study-flow-red-eta.vercel.app/)               |
+| Backend     | [StudyFlow API on Render](https://studyflow-backend-qnxc.onrender.com/)     |
+| Database    | MongoDB Atlas                                                               |
 | Source Code | [GitHub Repository](https://github.com/kukatireshmitha986-create/StudyFlow) |
 
 > **Note:** The backend uses Render hosting and may take a short time to respond after inactivity.
@@ -75,56 +75,78 @@ The application combines secure authentication, RESTful APIs, MongoDB database i
 
 ## 📸 Application Showcase
 
-### 1. Registration and Login
+### 01 — Authentication
 
-<p align="center">
-  <img src="screenshots/17-register.png" width="48%" />
-  <img src="screenshots/16-login.png" width="48%" />
-</p>
+\<p align="center">
+&#x20; \<b>Create an account and securely access your study planner.\</b>
+\</p>
 
-### 2. Dashboard
+\<p align="center">
+&#x20; \<img src="screenshots/17-register.png" width="48%" alt="StudyFlow Registration"/>
+&#x20; \<img src="screenshots/16-login.png" width="48%" alt="StudyFlow Login"/>
+\</p>
 
-<p align="center">
-  <img src="screenshots/31-live-final-dashboard.png" width="90%" />
-</p>
+### 02 — Dashboard
 
-### 3. Add Study Session
+\<p align="center">
+&#x20; \<b>Get an overview of your study activities and daily progress.\</b>
+\</p>
 
-<p align="center">
-  <img src="screenshots/26-live-add-session.png" width="90%" />
-</p>
+\<p align="center">
+&#x20; \<img src="screenshots/31-live-final-dashboard.png" width="90%" alt="StudyFlow Dashboard"/>
+\</p>
 
-### 4. Completed Study Session
+### 03 — Create Study Sessions
 
-<p align="center">
-  <img src="screenshots/28-live-completed-session.png" width="90%" />
-</p>
+\<p align="center">
+&#x20; \<b>Organize your subjects, topics, dates, durations, and reminder times.\</b>
+\</p>
 
-### 5. Mobile Responsive View
+\<p align="center">
+&#x20; \<img src="screenshots/26-live-add-session.png" width="90%" alt="Add Study Session"/>
+\</p>
 
-<p align="center">
-  <img src="screenshots/22-mobile-view.png" width="55%" />
-</p>
+### 04 — Track Learning Progress
+
+\<p align="center">
+&#x20; \<b>Manage your sessions and track completed learning activities.\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="screenshots/28-live-completed-session.png" width="90%" alt="Completed Study Session"/>
+\</p>
+
+### 05 — Responsive Design
+
+\<p align="center">
+&#x20; \<b>Access StudyFlow on different screen sizes.\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="screenshots/22-mobile-view\.png" width="55%" alt="StudyFlow Mobile Interface"/>
+\</p>
+
+---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,js,css,git,github,vscode&perline=5" alt="Technologies used"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,js,css,git,github,vscode&perline=5](https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,js,css,git,github,vscode\&perline=5)" alt="Technologies used"/>
+\</p>
 
-| Layer | Technologies |
-|:---|:---|
-| Frontend | React.js, Vite, JavaScript, CSS |
-| Routing | React Router |
-| Backend | Node.js, Express.js |
-| Database | MongoDB Atlas |
-| ODM | Mongoose |
-| Authentication | JWT |
-| Password Security | bcryptjs |
-| API Communication | Fetch API, async/await |
-| API Testing | Postman |
-| Version Control | Git, GitHub |
-| Deployment | Vercel, Render |
+| Layer             | Technologies                    |
+| :---------------- | :------------------------------ |
+| Frontend          | React.js, Vite, JavaScript, CSS |
+| Routing           | React Router                    |
+| Backend           | Node.js, Express.js             |
+| Database          | MongoDB Atlas                   |
+| ODM               | Mongoose                        |
+| Authentication    | JWT                             |
+| Password Security | bcryptjs                        |
+| API Communication | Fetch API, async/await          |
+| API Testing       | Postman                         |
+| Version Control   | Git, GitHub                     |
+| Deployment        | Vercel, Render                  |
 
 ## 🏗️ Architecture
 
@@ -220,20 +242,20 @@ https://studyflow-backend-qnxc.onrender.com
 
 ### Authentication Routes
 
-| Method | Endpoint | Description |
-|:---:|:---|:---|
-| POST | `/api/auth/register` | Register a new user |
-| POST | `/api/auth/login` | Authenticate a user |
+| Method | Endpoint             | Description         |
+| :----: | :------------------- | :------------------ |
+|  POST  | `/api/auth/register` | Register a new user |
+|  POST  | `/api/auth/login`    | Authenticate a user |
 
 ### Study Session Routes
 
-| Method | Endpoint | Description |
-|:---:|:---|:---|
-| POST | `/api/sessions` | Create a study session |
-| GET | `/api/sessions` | Retrieve personal sessions |
-| GET | `/api/sessions/:id` | Retrieve a session by ID |
-| PUT | `/api/sessions/:id` | Update a session |
-| DELETE | `/api/sessions/:id` | Delete a session |
+| Method | Endpoint            | Description                |
+| :----: | :------------------ | :------------------------- |
+|  POST  | `/api/sessions`     | Create a study session     |
+|   GET  | `/api/sessions`     | Retrieve personal sessions |
+|   GET  | `/api/sessions/:id` | Retrieve a session by ID   |
+|   PUT  | `/api/sessions/:id` | Update a session           |
+| DELETE | `/api/sessions/:id` | Delete a session           |
 
 **Authorization**
 
@@ -261,23 +283,23 @@ StudyFlow uses MongoDB Atlas with two primary models.
 
 ### User Model
 
-| Field | Description |
-|:---|:---|
-| name | User's name |
-| email | User's email address |
-| password | Hashed password |
+| Field    | Description          |
+| :------- | :------------------- |
+| name     | User's name          |
+| email    | User's email address |
+| password | Hashed password      |
 
 ### StudySession Model
 
-| Field | Description |
-|:---|:---|
-| subject | Study subject |
-| topic | Learning topic |
-| studyDate | Scheduled date |
-| duration | Duration in minutes |
-| reminderTime | Reminder time |
-| status | Pending or Completed |
-| user | Associated user reference |
+| Field        | Description               |
+| :----------- | :------------------------ |
+| subject      | Study subject             |
+| topic        | Learning topic            |
+| studyDate    | Scheduled date            |
+| duration     | Duration in minutes       |
+| reminderTime | Reminder time             |
+| status       | Pending or Completed      |
+| user         | Associated user reference |
 
 Each study session is linked to its respective user, supporting user-specific data access.
 
@@ -298,15 +320,15 @@ Each study session is linked to its respective user, supporting user-specific da
 
 The application was tested through Postman and browser-based checks.
 
-| Test Category | Test Cases |
-|:---|:---|
-| Authentication | Registration, login |
-| Authorization | Missing token, invalid JWT |
-| CRUD Operations | Create, read, update, delete |
-| Validation | Missing fields, invalid duration, reminder, and status |
+| Test Category      | Test Cases                                             |
+| :----------------- | :----------------------------------------------------- |
+| Authentication     | Registration, login                                    |
+| Authorization      | Missing token, invalid JWT                             |
+| CRUD Operations    | Create, read, update, delete                           |
+| Validation         | Missing fields, invalid duration, reminder, and status |
 | Session Management | Individual session retrieval and deletion verification |
-| Frontend | Forms, navigation, dashboard, progress |
-| Deployment | Live frontend and backend availability |
+| Frontend           | Forms, navigation, dashboard, progress                 |
+| Deployment         | Live frontend and backend availability                 |
 
 Additional API testing evidence is available in the `screenshots/` directory.
 
@@ -388,11 +410,11 @@ http://localhost:5173
 
 ## ☁️ Deployment
 
-| Service | Platform |
-|:---|:---|
-| Frontend Hosting | Vercel |
-| Backend Hosting | Render |
-| Cloud Database | MongoDB Atlas |
+| Service          | Platform      |
+| :--------------- | :------------ |
+| Frontend Hosting | Vercel        |
+| Backend Hosting  | Render        |
+| Cloud Database   | MongoDB Atlas |
 
 ### Backend Environment Variables
 
@@ -419,12 +441,12 @@ Never commit real secrets, passwords, or database credentials to GitHub.
 
 AI tools were used as development assistants during the project, particularly for coding guidance, debugging, integration, and documentation.
 
-| Development Task | AI-Assisted Prompt | Verification |
-|:---|:---|:---|
-| Backend APIs | Develop Express and MongoDB CRUD APIs with validation. | Reviewed implementation and tested endpoints in Postman. |
-| Authentication | Implement bcrypt hashing, JWT authentication, and protected routes. | Tested registration, login, invalid tokens, and authorization. |
-| React Frontend | Build a responsive study planner with dashboard and session management. | Tested forms, navigation, and dashboard updates. |
-| Debugging | Help resolve API, CORS, environment, and deployment issues. | Checked configuration and tested application integration. |
+| Development Task | AI-Assisted Prompt                                                      | Verification                                                   |
+| :--------------- | :---------------------------------------------------------------------- | :------------------------------------------------------------- |
+| Backend APIs     | Develop Express and MongoDB CRUD APIs with validation.                  | Reviewed implementation and tested endpoints in Postman.       |
+| Authentication   | Implement bcrypt hashing, JWT authentication, and protected routes.     | Tested registration, login, invalid tokens, and authorization. |
+| React Frontend   | Build a responsive study planner with dashboard and session management. | Tested forms, navigation, and dashboard updates.               |
+| Debugging        | Help resolve API, CORS, environment, and deployment issues.             | Checked configuration and tested application integration.      |
 
 AI-generated suggestions were reviewed, corrected where needed, and tested before being integrated into the project.
 
@@ -464,21 +486,8 @@ Building StudyFlow provided hands-on experience with:
 
 Aspiring Data Analyst | AI & ML Enthusiast | Full-Stack Development Learner
 
-<p>
-  <a href="https://github.com/kukatireshmitha986-create">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://linkedin.com/in/kukati-reshmitha-724686335">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+\<p>   \<a href="[https://github.com/kukatireshmitha986-create](https://github.com/kukatireshmitha986-create)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://linkedin.com/in/kukati-reshmitha-724686335](https://linkedin.com/in/kukati-reshmitha-724686335)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a> \</p>
 
 ---
 
-<p align="center">
-  <b>⭐ Like this project? Give the repository a star!</b>
-  <br/><br/>
-  <i>Designed and developed with dedication using the MERN Stack.</i>
-  <br/>
-  <b>StudyFlow — Plan Better. Learn Smarter. Track Your Progress.</b>
-</p>
+\<p align="center">   \<b>⭐ Like this project? Give the repository a star!\</b>   \<br/>\<br/>   \<i>Designed and developed with dedication using the MERN Stack.\</i>   \<br/>   \<b>StudyFlow — Plan Better. Learn Smarter. Track Your Progress.\</b> \</p>
