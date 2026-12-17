@@ -1,33 +1,24 @@
 # StudyFlow – Smart Study Planner
 
-<p align="center">
-  **Plan Better. Learn Smarter. Track Your Progress.**
-</p>
+**Plan Better. Learn Smarter. Track Your Progress.**
 
-<p align="center">
-  A full-stack MERN application that helps students organize study schedules, manage learning sessions, and track daily academic progress.
-</p>
+A full-stack MERN application that helps students organize study schedules, manage learning sessions, set reminder times, and track daily academic progress.
 
-<p align="center">
-  [Live Application](https://study-flow-red-eta.vercel.app/) | [GitHub Repository](https://github.com/kukatireshmitha986-create/StudyFlow) | [Backend API](https://studyflow-backend-qnxc.onrender.com/)
-</p>
+[![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black)](https://react.dev/) [![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/) [![Express](https://img.shields.io/badge/Express.js-API-000000?logo=express)](https://expressjs.com/) [![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/) [![Vercel](https://img.shields.io/badge/Frontend-Vercel-black?logo=vercel)](https://vercel.com/) [![Render](https://img.shields.io/badge/Backend-Render-purple)](https://render.com/)
 
-<p align="center">
-  ![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black)
-  ![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white)
-  ![Express](https://img.shields.io/badge/Express.js-API-000000?logo=express)
-  ![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white)
-  ![Vercel](https://img.shields.io/badge/Frontend-Vercel-black?logo=vercel)
-  ![Render](https://img.shields.io/badge/Backend-Render-purple)
-</p>
+**Live Application:** https://study-flow-red-eta.vercel.app/
+
+**GitHub Repository:** https://github.com/kukatireshmitha986-create/StudyFlow
+
+**Backend API:** https://studyflow-backend-qnxc.onrender.com/
 
 ---
 
 ## 1. Project Overview
 
-**StudyFlow** is a Smart Study Planner developed using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
+StudyFlow is a Smart Study Planner developed using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
 
-Students often struggle to organize their study schedules, remember planned learning activities, and monitor their academic progress. StudyFlow addresses these challenges through a centralized web application where users can schedule study sessions, manage learning topics, set reminder times, and monitor daily productivity.
+Students often struggle to organize study schedules, remember planned learning activities, and monitor their academic progress. StudyFlow addresses these challenges through a centralized web application where users can schedule study sessions, manage learning topics, set reminder times, and monitor daily productivity.
 
 The application combines secure authentication, personalized study-session management, in-app reminder indicators, and an interactive dashboard to provide an organized study-planning experience.
 
@@ -43,7 +34,7 @@ The application combines secure authentication, personalized study-session manag
 
 ## 2. Live Application
 
-**Explore the deployed application:**
+Explore the deployed application:
 
 - **Live Website:** https://study-flow-red-eta.vercel.app/
 - **Backend API:** https://studyflow-backend-qnxc.onrender.com/
@@ -79,6 +70,7 @@ StudyFlow provides a centralized solution to organize these activities and help 
 ## 5. Key Features
 
 ### Secure Authentication
+
 - User registration and login.
 - Password hashing using bcryptjs.
 - JWT-based authentication.
@@ -87,6 +79,7 @@ StudyFlow provides a centralized solution to organize these activities and help 
 - Logout and authentication-state management.
 
 ### Study Session Management
+
 - Create new study sessions.
 - View personal study sessions.
 - Edit existing study sessions.
@@ -95,6 +88,7 @@ StudyFlow provides a centralized solution to organize these activities and help 
 - Store subject, topic, study date, duration, and reminder time.
 
 ### Smart Dashboard
+
 - View today's study sessions.
 - Track completed and pending sessions.
 - Monitor daily study duration.
@@ -103,18 +97,21 @@ StudyFlow provides a centralized solution to organize these activities and help 
 - Highlight overdue sessions.
 
 ### In-App Reminder Indicators
+
 - Set a reminder time for each study session.
 - Identify sessions that have reached their reminder time.
 - Display Due Now and Overdue indicators.
 - Reflect session status in the dashboard.
 
 ### Progress Tracking
+
 - Count completed study sessions.
 - Track completed study duration.
 - Compare completed and pending sessions.
 - Display daily learning progress.
 
 ### Responsive User Interface
+
 - React-based interactive interface.
 - Organized dashboard and session forms.
 - Reusable React components.
@@ -224,7 +221,7 @@ The following screenshots demonstrate the application's user interface and core 
 
 | Registration Page | Login Page |
 |---|---|
-| ![Registration](screenshots/17-register.png) | ![Login](screenshots/16-login.png) |
+| ![Registration Page](screenshots/17-register.png) | ![Login Page](screenshots/16-login.png) |
 
 ### 9.2 Dashboard
 
@@ -246,7 +243,7 @@ The dashboard provides an overview of daily study activities and learning progre
 
 ### 9.5 Responsive Interface
 
-![Mobile View](screenshots/22-mobile-view.png)
+![Mobile Responsive View](screenshots/22-mobile-view.png)
 
 ### 9.6 API Testing Evidence
 
@@ -351,6 +348,7 @@ Security and data integrity were important considerations during development.
 The application was tested using Postman, browser-based verification, and live deployment checks.
 
 ### Authentication Testing
+
 - User registration.
 - User login.
 - Password hashing verification.
@@ -359,6 +357,7 @@ The application was tested using Postman, browser-based verification, and live d
 - Protected route verification.
 
 ### CRUD Testing
+
 - Create a study session.
 - Retrieve all study sessions.
 - Retrieve a session by ID.
@@ -367,6 +366,7 @@ The application was tested using Postman, browser-based verification, and live d
 - Verify successful deletion.
 
 ### Input Validation Testing
+
 - Missing topic.
 - Invalid duration.
 - Invalid reminder time.
@@ -374,6 +374,7 @@ The application was tested using Postman, browser-based verification, and live d
 - Invalid session ID.
 
 ### Frontend Testing
+
 - Registration and login.
 - Dashboard access.
 - Add and edit session functionality.
