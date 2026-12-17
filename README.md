@@ -2,47 +2,61 @@
 
 **Plan Better. Learn Smarter. Track Your Progress.**
 
-A full-stack MERN application that helps students organize study schedules, manage learning sessions, set reminder times, and track daily academic progress.
+A full-stack MERN application that helps students organize study schedules, manage learning sessions, set in-app reminders, and track daily academic progress.
 
-[![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black)](https://react.dev/) [![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/) [![Express](https://img.shields.io/badge/Express.js-API-000000?logo=express)](https://expressjs.com/) [![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/) [![Vercel](https://img.shields.io/badge/Frontend-Vercel-black?logo=vercel)](https://vercel.com/) [![Render](https://img.shields.io/badge/Backend-Render-purple)](https://render.com/)
+<p align="center">
 
-**Live Application:** https://study-flow-red-eta.vercel.app/
+[![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express.js-API-000000?logo=express)](https://expressjs.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Vercel](https://img.shields.io/badge/Frontend-Vercel-black?logo=vercel)](https://vercel.com/)
+[![Render](https://img.shields.io/badge/Backend-Render-purple)](https://render.com/)
 
-**GitHub Repository:** https://github.com/kukatireshmitha986-create/StudyFlow
+</p>
 
-**Backend API:** https://studyflow-backend-qnxc.onrender.com/
+**Live Application:** [StudyFlow Website](https://study-flow-red-eta.vercel.app/)
+
+**GitHub Repository:** [StudyFlow Source Code](https://github.com/kukatireshmitha986-create/StudyFlow)
+
+**Backend API:** [StudyFlow API](https://studyflow-backend-qnxc.onrender.com/)
 
 ---
 
 ## 1. Project Overview
 
-StudyFlow is a Smart Study Planner developed using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
+StudyFlow is a Smart Study Planner developed using the MERN stack: MongoDB, Express.js, React.js, and Node.js.
 
-Students often struggle to organize study schedules, remember planned learning activities, and monitor their academic progress. StudyFlow addresses these challenges through a centralized web application where users can schedule study sessions, manage learning topics, set reminder times, and monitor daily productivity.
+Students often find it difficult to organize study schedules, remember planned learning activities, and monitor their academic progress. StudyFlow addresses these challenges through a centralized web application where users can create study sessions, manage learning topics, set reminder times, and monitor daily productivity.
 
 The application combines secure authentication, personalized study-session management, in-app reminder indicators, and an interactive dashboard to provide an organized study-planning experience.
 
-| Project Detail | Description |
+| Project Information | Details |
 |---|---|
 | Project Name | StudyFlow – Smart Study Planner |
 | Program | She Builds – MERN Stack with AI-Assisted Development |
 | Application Type | Full-Stack Web Application |
-| Frontend | React.js |
+| Frontend | React.js and Vite |
 | Backend | Node.js and Express.js |
 | Database | MongoDB Atlas |
+| Authentication | JWT and bcryptjs |
+| API Testing | Postman |
 | Deployment | Vercel and Render |
 
 ## 2. Live Application
 
-Explore the deployed application:
+| Component | Link |
+|---|---|
+| Live Application | [Open StudyFlow](https://study-flow-red-eta.vercel.app/) |
+| Backend API | [Open Backend](https://studyflow-backend-qnxc.onrender.com/) |
+| GitHub Repository | [View Source Code](https://github.com/kukatireshmitha986-create/StudyFlow) |
 
-- **Live Website:** https://study-flow-red-eta.vercel.app/
-- **Backend API:** https://studyflow-backend-qnxc.onrender.com/
-- **GitHub Repository:** https://github.com/kukatireshmitha986-create/StudyFlow
+The frontend is deployed on Vercel, the backend is hosted on Render, and MongoDB Atlas is used for cloud database storage.
 
-Users can register an account and access their personal study dashboard.
+**Backend health check:** The API root endpoint returns a successful response when the server is running.
 
-*Note: The backend is hosted on Render's free service and may take a little time to respond after a period of inactivity.*
+*Note: The Render free service may take some time to respond after a period of inactivity.*
 
 ## 3. Problem Statement
 
@@ -58,18 +72,19 @@ StudyFlow provides a centralized solution to organize these activities and help 
 
 ## 4. Project Objectives
 
-- Develop a full-stack web application using the MERN stack.
+- Build a full-stack web application using the MERN stack.
 - Implement secure user registration and login.
-- Provide complete study-session CRUD functionality.
+- Develop complete study-session CRUD operations.
 - Protect user-specific information using JWT authentication.
-- Display daily study progress through a dashboard.
+- Display daily study progress through an interactive dashboard.
 - Implement in-app reminder-time indicators.
+- Integrate the frontend, backend, and cloud database.
 - Deploy the application using cloud hosting platforms.
 - Apply AI-assisted development practices and verify generated suggestions.
 
 ## 5. Key Features
 
-### Secure Authentication
+### Secure User Authentication
 
 - User registration and login.
 - Password hashing using bcryptjs.
@@ -91,7 +106,7 @@ StudyFlow provides a centralized solution to organize these activities and help 
 
 - View today's study sessions.
 - Track completed and pending sessions.
-- Monitor daily study duration.
+- Monitor completed study duration.
 - View daily learning progress.
 - Identify sessions that are due.
 - Highlight overdue sessions.
@@ -215,7 +230,7 @@ StudyFlow/
 
 ## 9. Application Screenshots
 
-The following screenshots demonstrate the application's user interface and core functionality.
+The following screenshots demonstrate the application's interface and main functionality.
 
 ### 9.1 User Authentication
 
@@ -249,7 +264,7 @@ The dashboard provides an overview of daily study activities and learning progre
 
 The repository also includes Postman screenshots demonstrating authentication, CRUD operations, authorization, and input validation.
 
-See the complete [screenshots directory](screenshots/).
+Explore the [complete screenshots directory](screenshots/).
 
 ## 10. Database Design
 
@@ -279,20 +294,20 @@ Each study session is associated with its respective user. Protected backend rou
 
 ## 11. REST API Documentation
 
-**Base URL**
+**Production Base URL**
 
 ```text
 https://studyflow-backend-qnxc.onrender.com
 ```
 
-### 11.1 Authentication Endpoints
+### Authentication Endpoints
 
 | HTTP Method | Endpoint | Description |
 |---|---|---|
 | POST | `/api/auth/register` | Register a new user |
 | POST | `/api/auth/login` | Authenticate an existing user |
 
-### 11.2 Study Session Endpoints
+### Study Session Endpoints
 
 All study-session endpoints require authentication.
 
@@ -304,7 +319,7 @@ All study-session endpoints require authentication.
 | PUT | `/api/sessions/:id` | Update a study session |
 | DELETE | `/api/sessions/:id` | Delete a study session |
 
-### 11.3 Authentication Header
+### Authentication Header
 
 Protected requests require a valid JWT access token.
 
@@ -312,7 +327,7 @@ Protected requests require a valid JWT access token.
 Authorization: Bearer <your_jwt_token>
 ```
 
-### 11.4 Example API Request
+### Example API Request
 
 Create a study session:
 
@@ -345,7 +360,7 @@ Security and data integrity were important considerations during development.
 
 ## 13. Testing and Quality Assurance
 
-The application was tested using Postman, browser-based verification, and live deployment checks.
+The application was tested using Postman, browser-based verification, and deployment checks.
 
 ### Authentication Testing
 
@@ -504,7 +519,21 @@ https://studyflow-backend-qnxc.onrender.com/api
 
 The frontend communicates with the deployed backend through this configured API URL.
 
-## 16. AI-Assisted Development
+## 16. Test Login
+
+The application supports individual user registration and login.
+
+For evaluation, use a dedicated demo account created through the registration page.
+
+| Detail | Value |
+|---|---|
+| Application URL | https://study-flow-red-eta.vercel.app/ |
+| Demo Email | Add your verified demo account email |
+| Demo Password | Add your verified demo account password |
+
+**Important:** Replace the two placeholders with the credentials of a working demo account before submitting. Do not publish your personal account password or any sensitive credentials.
+
+## 17. AI-Assisted Development
 
 AI tools were used as development assistants throughout the project to support coding, debugging, problem-solving, and documentation.
 
@@ -512,33 +541,31 @@ AI tools were used as development assistants throughout the project to support c
 
 > Build a Smart Study Planner backend using Node.js, Express.js, and MongoDB. Implement user registration, login, study-session CRUD APIs, Mongoose schemas, request validation, and protected routes.
 
+**Verification and correction:** Reviewed the generated routes and controller logic, then tested registration, login, and CRUD endpoints using Postman.
+
 ### Prompt 2 – Authentication and Security
 
 > Implement secure authentication using bcrypt password hashing and JWT. Create authentication middleware and ensure that each user can access and manage only their own study sessions.
+
+**Verification and correction:** Checked password hashing, tested protected endpoints with valid and invalid JWTs, and verified user-specific access.
 
 ### Prompt 3 – React Frontend
 
 > Develop a responsive React-based Smart Study Planner with registration, login, protected dashboard, add/edit session forms, and daily study progress tracking.
 
-### Prompt 4 – Debugging and Integration
+**Verification and correction:** Ran the frontend, checked form interactions, verified authentication flow, and tested frontend-backend API integration.
+
+### Prompt 4 – Debugging and Deployment
 
 > Help debug integration issues between a React frontend and Express backend. Review API requests, JWT authorization, environment variables, CORS configuration, and deployment-related errors.
 
-### Verification of AI-Generated Suggestions
+**Verification and correction:** Checked environment-variable configuration, resolved integration and deployment issues, and verified the deployed application.
 
-AI-generated code and recommendations were reviewed before integration. The implementation was checked through:
+### Responsible AI Usage
 
-- Running the backend and frontend.
-- Testing API endpoints with Postman.
-- Verifying database operations.
-- Checking authentication and authorization.
-- Testing invalid inputs.
-- Debugging frontend-backend integration.
-- Verifying the deployed application.
+AI-generated code and recommendations were reviewed before integration. AI tools supported development, while implementation, integration, testing, and final verification were part of the project workflow.
 
-AI tools supported development, while implementation, integration, testing, and final verification were part of the project workflow.
-
-## 17. Learning Outcomes
+## 18. Learning Outcomes
 
 Developing StudyFlow provided practical experience in:
 
@@ -557,7 +584,7 @@ Developing StudyFlow provided practical experience in:
 - Full-stack deployment using Vercel and Render.
 - Responsible AI-assisted software development.
 
-## 18. Future Enhancements
+## 19. Future Enhancements
 
 Potential improvements include:
 
@@ -568,7 +595,7 @@ Potential improvements include:
 - Personalized study recommendations.
 - Study streak tracking.
 
-## 19. Author
+## 20. Author
 
 **K. Reshmitha**
 
