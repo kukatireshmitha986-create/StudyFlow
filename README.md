@@ -75,58 +75,36 @@ The application combines secure authentication, RESTful APIs, MongoDB database i
 
 ## 📸 Application Showcase
 
-### 01 — Authentication
+### 1. Registration and Login
 
 <p align="center">
-  <b>Create an account and securely access your study planner.</b>
+  <img src="screenshots/17-register.png" width="48%" />
+  <img src="screenshots/16-login.png" width="48%" />
 </p>
+
+### 2. Dashboard
 
 <p align="center">
-  <img src="screenshots/17-register.png" width="48%" alt="StudyFlow Registration"/>
-  <img src="screenshots/16-login.png" width="48%" alt="StudyFlow Login"/>
+  <img src="screenshots/31-live-final-dashboard.png" width="90%" />
 </p>
 
-### 02 — Dashboard
+### 3. Add Study Session
 
 <p align="center">
-  <b>Get an overview of your study activities and daily progress.</b>
+  <img src="screenshots/26-live-add-session.png" width="90%" />
 </p>
+
+### 4. Completed Study Session
 
 <p align="center">
-  <img src="screenshots/31-live-final-dashboard.png" width="90%" alt="StudyFlow Dashboard"/>
+  <img src="screenshots/28-live-completed-session.png" width="90%" />
 </p>
 
-### 03 — Create Study Sessions
+### 5. Mobile Responsive View
 
 <p align="center">
-  <b>Organize your subjects, topics, dates, durations, and reminder times.</b>
+  <img src="screenshots/22-mobile-view.png" width="55%" />
 </p>
-
-<p align="center">
-  <img src="screenshots/26-live-add-session.png" width="90%" alt="Add Study Session"/>
-</p>
-
-### 04 — Track Learning Progress
-
-<p align="center">
-  <b>Manage your sessions and track completed learning activities.</b>
-</p>
-
-<p align="center">
-  <img src="screenshots/28-live-completed-session.png" width="90%" alt="Completed Study Session"/>
-</p>
-
-### 05 — Responsive Design
-
-<p align="center">
-  <b>Access StudyFlow on different screen sizes.</b>
-</p>
-
-<p align="center">
-  <img src="screenshots/22-mobile-view.png" width="55%" alt="StudyFlow Mobile Interface"/>
-</p>
-
----
 
 ## 🛠️ Tech Stack
 
